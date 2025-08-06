@@ -1,0 +1,13 @@
+PS C:\Users\nguye\OneDrive\Desktop\python1> & C:/Users/nguye/AppData/Local/Programs/Python/Python313/python.exe c:/Users/nguye/OneDrive/Desktop/python1/lab2-1.py
+Enter Civic Number: 701
+Enter Street Name: River Ave.
+Enter City Name: Moncton
+Enter Province Code: NB
+Enter Postal Code: E1B 6T4
+Enter Customer Name: Bert Cooper
+
+Ship to:
+Bert Cooper
+701 River Ave.
+Moncton, NB E1B 6T4
+PS C:\Users\nguye\OneDrive\Desktop\python1>
